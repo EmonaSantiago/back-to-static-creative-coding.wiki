@@ -1,5 +1,5 @@
 ## Navigatie naar de Creative pages 👩🏻‍💻🎨
-🟣 [POP-ART](https://github.com/EmonaSantiago/back-to-static-creative-coding/wiki/%F0%9F%97%AFPOP-ART)
+🟣 [POP-ART](https://github.com/EmonaSantiago/back-to-static-creative-coding/wiki/%F0%9F%9F%A3POP-ART)
 
 🟢 [Scroll-animation](https://github.com/EmonaSantiago/back-to-static-creative-coding/wiki/%F0%9F%9F%A2-Scroll-animation)
 
